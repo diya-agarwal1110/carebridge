@@ -1,0 +1,6 @@
+{
+  "name": "CareBridge AI",
+  "description": "An AI-powered healthcare ecosystem for trusted health information, medication reconciliation, clinician verification, and coordinated family care.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

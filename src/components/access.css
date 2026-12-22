@@ -1,0 +1,88 @@
+.access {
+  --ink:#102f54;
+  --blue:#145dc1;
+  display:flex; flex-direction:column; min-height:100svh; color:var(--ink);
+  font-family:"DM Sans","Segoe UI",sans-serif;
+  background:radial-gradient(ellipse at 95% 65%,#d7f5f1,transparent 52%), radial-gradient(ellipse at 0 36%,#e0eeff,transparent 58%),#f7fbff;
+}
+.access :is(a,button):focus-visible {outline:3px solid #2382dc;outline-offset:4px}
+.access button {cursor:pointer}
+.access header {background:#ffffffed;border-bottom:1px solid #dbe8f3}
+.access header>div,.access-logo,.access header button,.access-back,.access-identity,.access-card strong,.access-submit {display:flex;align-items:center;gap:8px}
+.access header>div {justify-content:space-between;width:min(1180px,92%);margin:auto;min-height:78px}
+.access-logo {font-size:24px;font-weight:750;letter-spacing:-1px;gap:5px}
+.access-logo span,.access-icon {display:grid;place-items:center;color:white;background:linear-gradient(135deg,#1171de,#009e9b);width:43px;height:43px;border-radius:14px;margin-right:6px}
+.access-logo b {color:#087f85}
+.access header button {font-size:15px;font-weight:600;color:#325575;padding:10px 0}
+.access h1,.access h2 {font-family:"Plus Jakarta Sans","Segoe UI",sans-serif;font-weight:700;line-height:1.2}
+.access-home {width:min(1080px,92%);margin:auto;padding:clamp(40px,7vh,86px) 0;text-align:center}
+.access-home h1 {font-size:clamp(36px,4vw,55px);letter-spacing:-.049em}
+.access-home h1 span {color:#1069be;background:linear-gradient(100deg,#145fc6 10%,#007f81);background-clip:text;-webkit-text-fill-color:transparent}
+.access-home>p {margin:16px 0 40px;color:#46617e;font-size:20px}
+.access-roles {display:grid;grid-template-columns:repeat(3,1fr);gap:24px;text-align:left}
+.access-card,.access-form,.access dialog {background:white;border-radius:24px;box-shadow:0 12px 36px #173e6910,0 2px 6px #14375e08;border:1px solid #dbe7f0;overflow:hidden}
+.access-card {display:flex;flex-direction:column;--accent:var(--blue)}
+.access-card.doctor {--accent:#007c78}
+.access-card.caregiver {--accent:#3659aa}
+.access-card:hover {border-color:var(--accent);box-shadow:0 14px 36px #173e6924}
+.access-card img {width:100%;aspect-ratio:1.78;object-fit:cover;object-position:center 9%}
+.access-card>div {padding:0 26px 25px;flex:1;display:flex;flex-direction:column}
+.access-icon {position:relative;background:var(--accent);width:56px;height:56px;border:4px solid white;border-radius:18px;margin:-29px 0 13px}
+.access h2 {font-size:27px;letter-spacing:-.035em}
+.access-card p,.access-form p,.access dialog p {color:#496079;margin:10px 0 22px;line-height:1.55}
+.access-card strong {margin-top:auto;color:var(--accent);border-top:1px solid #e0eaf3;padding-top:18px;justify-content:space-between;font-size:16px}
+.access footer {text-align:center;color:#526d86;padding:16px 0 24px;font-size:14px}
+.access dialog {margin:auto;width:min(92%,440px);padding:30px;color:var(--ink)}
+.access dialog::backdrop {background:#09244466}
+.access dialog button {float:right}
+.access-form {margin:36px auto;width:min(94%,500px);padding:clamp(20px,4vw,36px)}
+.access-form a {color:var(--blue);font-weight:650}
+.access-form a:hover {text-decoration:underline}
+.access-identity {margin:24px 0 12px;color:#00736e;font-weight:650}
+.access-identity img {width:44px;height:44px;border-radius:50%;object-fit:cover}
+.access-form h1 {font-size:30px;letter-spacing:-.035em}
+.access-form .access-notice {font-size:14px;background:#edf6ff;border-radius:12px;padding:12px 15px;margin:18px 0}
+.access-form form {display:grid;gap:16px}
+.access label {font-size:15px;display:block;font-weight:600}
+.access input {display:block;border:1px solid #aac1d6;width:100%;border-radius:10px;padding:11px 13px;font-size:16px;font-weight:400;margin-top:6px;color:var(--ink)}
+.access input:focus {outline:3px solid #c6e6ff;border-color:var(--blue)}
+.access-password {position:relative}
+.access-password input {padding-right:50px}
+.access-password button {position:absolute;right:0;top:0;padding:12px;color:#506982}
+.access small {display:block;font-size:14px;color:#506982;font-weight:400;margin-top:6px}
+.access-forgot {justify-self:end;font-size:15px}
+.access-submit {justify-content:center;border-radius:12px;background:var(--blue);color:white;font-weight:650;padding:14px}
+.access-submit:hover {background:#114d9c}
+.access-links {text-align:center;margin-top:22px}
+.access-form [role=alert] {color:#a02a26;margin:0}
+@media(max-width:850px){
+  .access-roles {gap:12px}
+  .access-card>div {padding:0 16px 18px}
+  .access-card strong {font-size:14px}
+}
+@media(max-width:720px){
+  .access header>div {min-height:66px}
+  .access-logo {font-size:19px}
+  .access-logo span {width:35px;height:35px;border-radius:11px;margin-right:2px}
+  .access header button {font-size:13px;gap:4px}
+  .access-home {max-width:480px;padding:32px 0}
+  .access-home>p {font-size:17px;margin:12px 0 24px}
+  .access-roles {grid-template-columns:1fr;gap:16px}
+  .access-card {display:grid;grid-template-columns:31% 1fr;border-radius:18px}
+  .access-card img {height:100%;object-position:50% 25%}
+  .access-card>div {padding:16px;display:block}
+  .access-icon {float:right;width:30px;height:30px;border:0;border-radius:9px;margin:0}
+  .access-icon svg {width:18px}
+  .access h2 {font-size:21px}
+  .access-card p {font-size:14px;margin:7px 0 10px}
+  .access-card strong {padding-top:9px}
+  .access-form {margin:20px auto}
+}
+
+.access .access-check {display:flex;align-items:center;gap:10px;font-size:16px;line-height:1.5;cursor:pointer;color:var(--ink)}
+.access .access-check input[type=checkbox] {width:20px;height:20px;margin:0;padding:0;flex:none;accent-color:var(--blue)}
+
+
+.access-assistance {margin-top:16px;text-align:center;color:var(--blue);font-weight:600}
+.access-assistance a:hover {text-decoration:underline}
+.access-form [role=alert] {overflow-wrap:anywhere}
